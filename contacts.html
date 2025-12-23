@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - QScape</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.min.css">
+    
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+
+    <header class="header header--light">
+    <div class="container header-inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/logo.svg" alt="QScape Logo" class="logo__image logo__image--default">
+                
+                <img src="assets/images/logo_dark.svg" alt="QScape Logo" class="logo__image logo__image--light-theme">
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">О компании</a></li>
+                <li><a href="index.html">Услуги</a></li>
+                <li><a href="index.html">Портфолио</a></li>
+                <li><a href="index.html">Вакансии</a></li>
+                <li><a href="contacts.html" class="style='color: #5EBEB8;'">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="contact-block">
+            <a href="tel:+79200678467" class="phone">+7 (920) 067-84-67</a>
+            <button class="callback" onclick="openModal()">Заказать звонок</button>
+        </div>
+
+        <button class="burger-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="mobile-menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+        <div class="mobile-menu-wrapper" id="mobileMenu">
+            <nav class="mobile-nav-list">
+                <a href="index.html">О компании</a>
+                <a href="index.html">Услуги</a>
+                <a href="index.html">Портфолио</a>
+                <a href="index.html">Вакансии</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="mobile-contact">
+                <a href="tel:+79200678467" class="phone" style="font-size: 18px;">+7 (920) 067-84-67</a>
+                <button class="callback" onclick="toggleMenu(); openModal();" style="font-size: 16px;">Заказать звонок</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <span>Контакты</span>
+            </div>
+            <h1 class="page-title">Контакты</h1>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div id="yandex-map"></div>
+        
+        <div class="contact-promo-banner" onclick="openModal()">
+            <span class="banner-text">Вопросы к руководителю? Пишите напрямую!</span>
+            <button class="banner-btn">Написать</button>
+        </div>
+    </section>
+
+    <section class="contacts-details">
+        <div class="container">
+            <div class="contacts-intro">
+                <h2>Свяжитесь с нами</h2>
+                <p>Мы всегда готовы обсудить ваш проект, ответить на вопросы или просто пообщаться. Выберите удобный способ связи.</p>
+            </div>
+
+            <div class="contacts-grid">
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/phone (2).svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Телефон поддержки</span>
+                        <a href="tel:+79200678467" class="contact-value">+7 (920) 067-84-67</a>
+                        <span class="contact-sub">Пн-Пт: 9:00-19:00</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/mail (2).svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Электронная почта</span>
+                        <a href="mailto:info@qscape.ru" class="contact-value">info@qscape.ru</a>
+                        <span class="contact-sub">Отвечаем в течение 30 минут</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/maps.svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Центральный офис</span>
+                        <span class="contact-value">г. Нижний Новгород,<br> ул. Ковалихинская, д. 72Б</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.svg" alt="">
+                </div>
+                <a href="tel:+79200678467" class="footer-contact-item bold">+7 (920) 067-84-67</a>
+                <a href="mailto:info@qscape.ru" class="footer-contact-item">info@qscape.ru</a>
+                <span class="footer-contact-item">г. Нижний Новгород, <br>ул. Ковалихинская, д. 72Б</span>
+            </div>
+
+            <div class="footer-nav-col">
+                <div class="footer-nav-title">Контакты</div>
+                <nav class="footer-nav-list">
+                    <a href="#">О компании</a>
+                    <a href="#">Услуги</a>
+                    <a href="#">Портфолио</a>
+                    <a href="#">Вакансии</a>
+                    <a href="#">Контакты</a>
+                </nav>
+            </div>
+
+            <div class="footer-nav-col">
+                <div class="footer-nav-title">Услуги</div>
+                <nav class="footer-nav-list">
+                    <a href="#">Разработка сайтов</a>
+                    <a href="#">Мобильные приложения</a>
+                    <a href="#">Внедрение Битрикс24</a>
+                    <a href="#">SEO Продвижение</a>
+                </nav>
+            </div>
+
+            <div class="footer-nav-col">
+                <div class="footer-nav-title">Документы</div>
+                <nav class="footer-nav-list">
+                    <a href="#">Скачать реквизиты</a>
+                    <a href="#">Политика конфиденциальности</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 ООО "КУСКЕЙП" Все права защищены
+        </div>
+    </div>
+</footer>
+    <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-window">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <div class="contact-form-card" style="width: 100%; box-shadow: none; padding: 0;">
+            <h3 style="margin-bottom: 20px;">Заказать звонок</h3>
+            <form onsubmit="event.preventDefault(); alert('Спасибо! Мы перезвоним вам в ближайшее время.'); closeModal(); this.reset();">
+                <div class="form-group">
+                    <label class="form-label">Ваше имя</label>
+                    <input type="text" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Телефон</label>
+                    <input type="tel" class="form-input" required>
+                </div>
+                <button type="submit" class="form-btn">Жду звонка</button>
+                <p class="form-policy">Нажимая на кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+        </div>
+    </div>
+</div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
