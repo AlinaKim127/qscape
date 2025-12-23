@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - QScape</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.min.css">
+    
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+
+    @@include('partials/header.html', {
+        "class": "header header--light",
+        "contactActive": "style='color: #5EBEB8;'"
+    })
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <span>Контакты</span>
+            </div>
+            <h1 class="page-title">Контакты</h1>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div id="yandex-map"></div>
+        
+        <div class="contact-promo-banner" onclick="openModal()">
+            <span class="banner-text">Вопросы к руководителю? Пишите напрямую!</span>
+            <button class="banner-btn">Написать</button>
+        </div>
+    </section>
+
+    <section class="contacts-details">
+        <div class="container">
+            <div class="contacts-intro">
+                <h2>Свяжитесь с нами</h2>
+                <p>Мы всегда готовы обсудить ваш проект, ответить на вопросы или просто пообщаться. Выберите удобный способ связи.</p>
+            </div>
+
+            <div class="contacts-grid">
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/phone (2).svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Телефон поддержки</span>
+                        <a href="tel:+79200678467" class="contact-value">+7 (920) 067-84-67</a>
+                        <span class="contact-sub">Пн-Пт: 9:00-19:00</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/mail (2).svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Электронная почта</span>
+                        <a href="mailto:info@qscape.ru" class="contact-value">info@qscape.ru</a>
+                        <span class="contact-sub">Отвечаем в течение 30 минут</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <img src="assets/images/maps.svg" alt="">
+                    </div>
+                    <div class="contact-text-content">
+                        <span class="contact-label">Центральный офис</span>
+                        <span class="contact-value">г. Нижний Новгород,<br> ул. Ковалихинская, д. 72Б</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    @@include('partials/footer.html')
+    @@include('partials/modal.html')
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+.page-header {
+    padding: 40px 0 40px;
+    background-color: $bg-light;
+}
+
+.breadcrumbs {
+    font-size: 16px;
+    color: $text-gray;
+    margin-bottom: 20px;
+
+    span {
+        color: $text-gray;
+    }
+
+    a:hover {
+        color: $accent-teal;
+    }
+}
+
+h1.page-title {
+    font-weight: 900;
+    font-size: clamp(32px, 5vw, 48px);
+    color: $text-dark;
+    margin: 0;
+}
+
+.map-section {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: #eee;
+    margin-bottom: 80px;
+}
+
+#yandex-map {
+    width: 100%;
+    height: 100%;
+}
+
+// Анимация градиента (дублируем на случай, если не импортирована из home)
+@keyframes gradientMove {
+    0% {
+        background-position: 100% 0%;
+    }
+
+    100% {
+        background-position: -100% 0%;
+    }
+}
+
+.contact-promo-banner {
+    position: absolute;
+    top: 15%;
+    right: 3%;
+    transform: translateY(-50%);
+    width: 468px;
+    height: 60px;
+    background: linear-gradient(90deg, $bg-dark, $accent-teal, $bg-dark);
+    background-size: 200% 100%;
+    animation: gradientMove 5s linear infinite;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    cursor: pointer;
+    transition: transform 0.3s;
+
+    &:hover {
+        transform: translateY(-50%) scale(1.02);
+    }
+
+    .banner-text {
+        color: #fff;
+        font-weight: 700;
+        font-size: 16px;
+        text-transform:none;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    .banner-btn {
+        background: #fff;
+        color: $text-dark;
+        border: none;
+        border-radius: 5px;
+        padding: 8px 20px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+    }
+}
+
+.contacts-details {
+    padding-bottom: 100px;
+}
+
+.contacts-intro {
+    max-width: 600px;
+    margin-bottom: 60px;
+}
+
+.contacts-intro h2 {
+    font-weight: 900;
+    font-size: 36px;
+    color: $text-dark;
+    margin-bottom: 20px;
+}
+
+.contacts-intro p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: $text-dark;
+    text-align: justify;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.contact-icon-box {
+    width: 62px;
+    height: 62px;
+    background: $icon-bg;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+.contact-text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact-label {
+    font-weight: 500;
+    font-size: 20px;
+    color: $text-gray;
+}
+
+.contact-value {
+    font-weight: 600;
+    font-size: 24px;
+    color: $text-dark;
+    line-height: 1.3;
+}
+
+.contact-sub {
+    font-size: 16px;
+    color: $text-gray;
+    margin-top: 5px;
+}
+
+@media (max-width: 1200px) {
+    .contacts-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contact-promo-banner {
+        right: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .map-section {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #yandex-map {
+        height: 400px;
+    }
+
+    .contact-promo-banner {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        width: 100%;
+        height: auto;
+        margin-top: -10px; // Небольшой наезд или отступ
+        border-radius: 0;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+
+        &:hover {
+            transform: none;
+        }
+    }
+
+    h1.page-title {
+        font-size: 36px;
+    }
+
+    .contacts-intro h2 {
+        font-size: 28px;
+    }
+
+    .contacts-intro p {
+        text-align: left;
+    }
+}

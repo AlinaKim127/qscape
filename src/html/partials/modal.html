@@ -1,0 +1,20 @@
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-window">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <div class="contact-form-card" style="width: 100%; box-shadow: none; padding: 0;">
+            <h3 style="margin-bottom: 20px;">Заказать звонок</h3>
+            <form onsubmit="event.preventDefault(); alert('Спасибо! Мы перезвоним вам в ближайшее время.'); closeModal(); this.reset();">
+                <div class="form-group">
+                    <label class="form-label">Ваше имя</label>
+                    <input type="text" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Телефон</label>
+                    <input type="tel" class="form-input" required>
+                </div>
+                <button type="submit" class="form-btn">Жду звонка</button>
+                <p class="form-policy">Нажимая на кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+        </div>
+    </div>
+</div>

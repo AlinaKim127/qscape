@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QScape - Разработка сайтов и приложений</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.min.css">
+</head>
+<body>
+
+    @@include('partials/header.html', {
+        "class": "header",
+        "contactActive": ""
+    })
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-top">
+                <div class="hero-content">
+                    <h1>Разрабатываем сайты и мобильные приложения</h1>
+                    <p class="hero-subtitle">Аккредитованная IT-компания, создающая высоконагруженные экосистемы для бизнеса и государства.</p>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="openModal()">Узнать стоимость</button>
+                        <button class="btn btn-outline">Наше портфолио</button>
+                    </div>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <img src="assets/images/clock.svg" alt="">
+                            <span class="stat-number">4</span>
+                        </div>
+                        <p class="stat-desc">года успешной работы на рынке веб-разработки</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <img src="assets/images/people (2).svg" alt="">
+                            <span class="stat-number">14</span>
+                        </div>
+                        <p class="stat-desc">профессионалов в команде штатных специалистов</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <img src="assets/images/roketa.svg" alt="">
+                            <span class="stat-number">180+</span>
+                        </div>
+                        <p class="stat-desc">успешно запущенных проектов различной сложности</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <img src="assets/images/medal.svg" alt="">
+                            <span class="stat-number">2021</span>
+                        </div>
+                        <p class="stat-desc">разработчики года</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-stack">
+                <div class="tech-stack-title">Технологический стек</div>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h3>
+                            <img src="assets/images/web (2).svg" alt="">
+                            Web-разработка
+                        </h3>
+                        <p class="tech-desc">JavaScript, PHP, Laravel Framework</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>
+                            <img src="assets/images/mobile.svg" alt="">
+                            Мобильные приложения
+                        </h3>
+                        <p class="tech-desc">React Native, Flutter, Swift, Kotlin</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>
+                            <img src="assets/images/house (2).svg" alt="">
+                            Предприятия
+                        </h3>
+                        <p class="tech-desc">Bitrix, Bitrix D7 Framework</p>
+                    </div>
+                    <div class="tech-item">
+                        <h3>
+                            <img src="assets/images/infrastrucrure.svg" alt="">
+                            Инфраструктура
+                        </h3>
+                        <p class="tech-desc">Docker, Git, CI/CD</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="container" style="display:flex; justify-content:center;">
+            <div class="ad-banner banner-leaderboard" onclick="openModal()">
+                <div class="banner-text">Скидка 20% на SEO при заказе сайта</div>
+                <button class="banner-btn">Получить</button>
+            </div>
+            <div class="ad-banner banner-full" onclick="openModal()">
+                <div class="banner-text">Скидка 20% на SEO</div>
+                <button class="banner-btn">Получить</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2>Реализуем проекты любой сложности</h2>
+            <p class="services-subtitle">Мы не просто пишем код, мы создаем инструменты для решения бизнес-задач. От идеи до поддержки готового продукта.</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-box">
+                       <img src="assets/images/analityc.svg" alt="">
+                    </div>
+                    <h3 class="service-title">Аналитика</h3>
+                    <p class="service-desc">Изучаем нишу, конкурентов и целевую аудиторию. Формируем стратегию.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="assets/images/design (2).svg" alt="">
+                    </div>
+                    <h3 class="service-title">Дизайн</h3>
+                    <p class="service-desc">Создаем удобные интерфейсы (UI/UX), которые решают задачи пользователей.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="assets/images/web_dark.svg" alt="">
+                    </div>
+                    <h3 class="service-title">Разработка</h3>
+                    <p class="service-desc">Пишем чистый код, внедряем интеграции, тестируем и запускаем проект.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="assets/images/razvitie.svg" alt="">
+                    </div>
+                    <h3 class="service-title">Развитие</h3>
+                    <p class="service-desc">Техническая поддержка, SEO-продвижение и маркетинговое сопровождение.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="features-header">
+                <h2>Почему наши сайты хорошо продают?</h2>
+                <p>Мы используем аналитический подход, фокусируясь на пользовательском опыте и метриках, а не на абстрактном дизайне.</p>
+            </div>
+
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-title">
+                        <div class="feature-icon-check">
+                            <img src="assets/images/check (2).svg" alt="">
+                        </div>
+                        Скорость и SEO
+                    </div>
+                    <p class="feature-desc">Чистый и быстрый код. Готовность к индексации и продвижению сразу после запуска.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">
+                        <div class="feature-icon-check">
+                            <img src="assets/images/check (2).svg" alt="">
+                        </div>
+                        Безупречный UX/UI
+                    </div>
+                    <p class="feature-desc">Интерфейсы, построенные на логике и удобстве, что напрямую повышает конверсию.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">
+                        <div class="feature-icon-check">
+                            <img src="assets/images/check (2).svg" alt="">
+                        </div>
+                        Маркетинг
+                    </div>
+                    <p class="feature-desc">Начинаем с анализа ниши, конкурентов и пути клиента для выявления триггеров.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="portfolio-top">
+                <div class="portfolio-text">
+                    <h2>Реализованные проекты</h2>
+                    <p>Ключевые кейсы, демонстрирующие наш подход.</p>
+                </div>
+                <a href="#" class="btn-pill">
+                    Смотреть все
+                    <img src="assets/images/strelka.svg" alt="">
+                </a>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="project-card card-large bg-vr">
+                    <div class="project-arrow">
+                        <img src="assets/images/strelka.svg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">VR Pass</h3>
+                        <p class="project-desc">Создание корпоративного сайта для компании «VR Pass»</p>
+                    </div>
+                </div>
+                <div class="project-card card-small bg-im">
+                    <div class="project-arrow">
+                        <img src="assets/images/strelka.svg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ИнжМаксСервис</h3>
+                        <p class="project-desc">Создание Landing Page для компании «ИнжМаксСервис»</p>
+                    </div>
+                </div>
+                <div class="project-card card-small bg-tts">
+                    <div class="project-arrow">
+                        <img src="assets/images/strelka.svg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">TTS Studio</h3>
+                        <p class="project-desc">Создание Landing Page для компании «TTS Studio»</p>
+                    </div>
+                </div>
+                <div class="project-card card-large bg-stl">
+                    <div class="project-arrow">
+                       <img src="assets/images/strelka.svg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Стальвека</h3>
+                        <p class="project-desc">Создание интернет-магазина для компании «Стальвека»</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners-section">
+        <div class="container">
+            <h3 class="partners-title">Нам доверяют ведущие компании России</h3>
+            <div class="partners-logos">
+                <div class="partner-logo"><img src="assets/images/brand1.png" alt=""></div>
+                <div class="partner-logo"><img src="assets/images/brand2.png" alt=""></div>
+                <div class="partner-logo"><img src="assets/images/brand3.png" alt=""></div>
+                <div class="partner-logo"><img src="assets/images/brand4.png" alt=""></div>
+                <div class="partner-logo"><img src="assets/images/brand5.png" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <div class="container">
+            <div class="reviews-header-row">
+                <div class="reviews-title">
+                    <h2>Отзывы клиентов</h2>
+                    <p>Мы гордимся тем, что наши клиенты возвращаются.</p>
+                </div>
+                <div class="reviews-nav">
+                    <div class="nav-btn nav-btn-prev">
+                        <img style="transform: scaleX(-1)" src="assets/images/strelka_left.svg" alt="">
+                    </div>
+                    <div class="nav-btn nav-btn-next">
+                        <img src="assets/images/strelka.svg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"></div>
+                        <div class="reviewer-text">
+                            <h4>Алексей Смирнов</h4>
+                            <p>Ген. директор "СтройГрупп"</p>
+                        </div>
+                    </div>
+                    <p class="review-content">«Команда QScape проявила себя как надежный партнер. Разработали сложный корпоративный портал в сжатые сроки»</p>
+                    <div class="review-stars">
+                        <img src="assets/images/stars.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"></div>
+                        <div class="reviewer-text">
+                            <h4>Мария Иванова</h4>
+                            <p>Маркетолог "EcoLife"</p>
+                        </div>
+                    </div>
+                    <p class="review-content">«Благодаря новому интернет-магазину наши продажи выросли на 40% за первый квартал. Дизайн отличный»</p>
+                    <div class="review-stars">
+                        <img src="assets/images/stars.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"></div>
+                        <div class="reviewer-text">
+                            <h4>Василий Котов</h4>
+                            <p>Основатель стартапа</p>
+                        </div>
+                    </div>
+                    <p class="review-content">«Заказывали мобильное приложение. Понравился подход к UX-исследованиям. Приложение получилось быстрым»</p>
+                    <div class="review-stars">
+                        <img src="assets/images/stars.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container contact-inner">
+            <div class="contact-info">
+                <h2>Готовы обсудить ваш проект?</h2>
+                <p class="contact-desc">Оставьте заявку, и мы проведем бесплатный аудит вашего текущего сайта или предложим концепцию нового проекта в течение 24 часов.</p>
+                
+                <div class="contact-benefits">
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><img src="assets/images/check (2).svg" alt=""></div>
+                        Бесплатная консультация
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><img src="assets/images/check (2).svg" alt=""></div>
+                        Расчет сметы за 1 день
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><img src="assets/images/check (2).svg" alt=""></div>
+                        Персональный менеджер
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h3>Связаться с нами</h3>
+                <form onsubmit="event.preventDefault(); alert('Спасибо! Ваша заявка отправлена.'); this.reset();">
+                    <div class="form-group">
+                        <label class="form-label">Ваше имя</label>
+                        <input type="text" class="form-input" placeholder="" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Телефон</label>
+                        <input type="tel" class="form-input" placeholder="" required>
+                    </div>
+                    <button type="submit" class="form-btn">Отправка заявки</button>
+                    <p class="form-policy">Нажимая на кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    @@include('partials/footer.html')
+    @@include('partials/modal.html')
+
+    <script src="js/main.js"></script>
+</body>
+</html>

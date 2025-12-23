@@ -1,0 +1,47 @@
+<header class="@@class">
+    <div class="container header-inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/logo.svg" alt="QScape Logo" class="logo__image logo__image--default">
+                
+                <img src="assets/images/logo_dark.svg" alt="QScape Logo" class="logo__image logo__image--light-theme">
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">О компании</a></li>
+                <li><a href="index.html">Услуги</a></li>
+                <li><a href="index.html">Портфолио</a></li>
+                <li><a href="index.html">Вакансии</a></li>
+                <li><a href="contacts.html" class="@@contactActive">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="contact-block">
+            <a href="tel:+79200678467" class="phone">+7 (920) 067-84-67</a>
+            <button class="callback" onclick="openModal()">Заказать звонок</button>
+        </div>
+
+        <button class="burger-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="mobile-menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+        <div class="mobile-menu-wrapper" id="mobileMenu">
+            <nav class="mobile-nav-list">
+                <a href="index.html">О компании</a>
+                <a href="index.html">Услуги</a>
+                <a href="index.html">Портфолио</a>
+                <a href="index.html">Вакансии</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="mobile-contact">
+                <a href="tel:+79200678467" class="phone" style="font-size: 18px;">+7 (920) 067-84-67</a>
+                <button class="callback" onclick="toggleMenu(); openModal();" style="font-size: 16px;">Заказать звонок</button>
+            </div>
+        </div>
+    </div>
+</header>

@@ -1,0 +1,228 @@
+header {
+    background-color: $bg-dark;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    z-index: 100;
+
+    // Стили для светлой темы хедера
+    &.header--light {
+        background-color: $bg-light;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+
+        // Логика смены логотипа
+        .logo {
+            .logo__image--default {
+                display: none;
+            }
+
+            .logo__image--light-theme {
+                display: block;
+            }
+        }
+
+        .nav-menu a {
+            color: $text-dark;
+            opacity: 1;
+
+            &:hover {
+                color: $accent-teal;
+            }
+        }
+
+        .phone {
+            color: $text-dark;
+        }
+
+        .burger-btn span {
+            background-color: $text-dark;
+        }
+
+        .burger-btn.active span {
+            background-color: $text-white;
+        }
+    }
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 20; // ИСПРАВЛЕНО: Было 1100. Сделали меньше, чем у меню (1050)
+    position: relative;
+
+    // Стили картинок логотипа
+    .logo__image {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
+    // По умолчанию скрываем лого для светлой темы
+    .logo__image--light-theme {
+        display: none;
+    }
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 100px;
+}
+
+.nav-menu a {
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: $text-white;
+    opacity: 0.9;
+
+    &:hover {
+        color: $accent-teal;
+    }
+}
+
+.contact-block {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.phone {
+    font-weight: 600;
+    font-size: 16px;
+    color: $text-white;
+}
+
+.callback {
+    font-size: 14px;
+    color: $accent-teal;
+    text-decoration: underline;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+// Burger Button
+.burger-btn {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1100; // Оставляем высоким, чтобы кнопка была поверх меню
+    position: relative;
+
+    span {
+        width: 100%;
+        height: 2px;
+        background-color: $text-white;
+        transition: 0.3s;
+        border-radius: 2px;
+    }
+
+    &.active {
+        span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 6px);
+        }
+
+        span:nth-child(2) {
+            opacity: 0;
+        }
+
+        span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -6px);
+        }
+    }
+}
+
+// Mobile Menu
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    backdrop-filter: blur(3px);
+
+    &.active {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+.mobile-menu-wrapper {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 300px;
+    height: 100vh;
+    background-color: $bg-dark;
+    z-index: 1050; // Меню выше оверлея (1000) и логотипа (20)
+    padding: 80px 30px 40px;
+    transition: 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+
+    &.active {
+        right: 0;
+    }
+}
+
+.mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+
+    a {
+        color: $text-white;
+        font-weight: 500;
+        font-size: 18px;
+        text-transform: uppercase;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        width: 100%;
+        padding-bottom: 10px;
+    }
+}
+
+.mobile-contact {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    .phone {
+        color: #fff;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav-menu,
+    .contact-block {
+        display: none;
+    }
+
+    .burger-btn {
+        display: flex;
+    }
+}
